@@ -19,6 +19,10 @@ an MCP server for searching Australian legislation and checking citations, and
 [paperpack](https://github.com/ChangkeunJ/paperpack), a browser calculator for Australian
 working holiday tax and departing superannuation, with sources for its figures.
 
+I also took part in Gray Swan Arena's IPI Black indirect prompt injection
+challenge. The writeups (in Korean), payloads and arena transcripts from
+Waves 1-2 are in [ipi-black-wave1-log](https://github.com/ChangkeunJ/ipi-black-wave1-log).
+
 Other work: [visa-times](https://github.com/ChangkeunJ/visa-times),
 [rent-check](https://github.com/ChangkeunJ/rent-check),
 [rate-ledger](https://github.com/ChangkeunJ/rate-ledger) and
