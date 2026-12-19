@@ -1,35 +1,28 @@
-Hi, I'm David (@ChangkeunJ), a freelance full-stack developer in Korea and Australia.
-I build browser tools and work with Australian public data, mostly in TypeScript.
+# David Jang
 
-I'm working on [shotscrub](https://github.com/ChangkeunJ/shotscrub), a tool for covering
-keys, tokens and passwords in screenshots before sharing them. The image stays in your
-browser. You can check the suggested boxes, add your own and save a redacted PNG.
+Freelance full-stack developer · South Korea & Australia · [reiot92@gmail.com](mailto:reiot92@gmail.com)
 
-Sample image. All credentials shown below are fake.
+I build browser tools and APIs with TypeScript, React, Node.js and PostgreSQL. Much of my work uses Australian public data.
 
-[![Sample terminal with fake credentials, before and after redaction](https://raw.githubusercontent.com/ChangkeunJ/shotscrub/master/demo.gif)](https://shotscrub.pages.dev/)
+## Selected projects
 
-[Try shotscrub](https://shotscrub.pages.dev/) or
-[pick a small contribution](https://github.com/ChangkeunJ/shotscrub/issues?q=is%3Aissue+is%3Aopen).
-The [contributing guide](https://github.com/ChangkeunJ/shotscrub/blob/master/CONTRIBUTING.md)
-covers running it locally and reporting a missed detection with made-up credentials.
+[**shotscrub**](https://github.com/ChangkeunJ/shotscrub) · [Try it](https://shotscrub.pages.dev/) · [Demo](https://github.com/ChangkeunJ/shotscrub/blob/master/demo.gif) · [Contribute](https://github.com/ChangkeunJ/shotscrub/blob/master/CONTRIBUTING.md)<br>
+Paste a screenshot to find and redact API keys and passwords. OCR runs in your browser, so the image stays on your device.
 
-I also maintain [australian-law-mcp](https://github.com/ChangkeunJ/australian-law-mcp),
-an MCP server for searching Australian legislation and checking citations, and
-[paperpack](https://github.com/ChangkeunJ/paperpack), a browser calculator for Australian
-working holiday tax and departing superannuation, with sources for its figures.
+[**australian-law-mcp**](https://github.com/ChangkeunJ/australian-law-mcp) · [Examples](https://github.com/ChangkeunJ/australian-law-mcp/blob/main/docs/tools.md)<br>
+This MCP server checks citations against Australia's Federal Register of Legislation and shows how the wording of a section changed between two dates.
 
-I also took part in Gray Swan Arena's IPI Black indirect prompt injection
-challenge (Waves 1-2; writeups, payloads and arena transcripts are kept in a
-private repository).
+[**paperpack**](https://github.com/ChangkeunJ/paperpack) · [Open calculator](https://paperpack-7v7.pages.dev/)<br>
+I built this calculator for working holiday makers in Australia. It estimates income tax and departing super payments, shows the maths and links each figure to its source.
 
-Other work: [visa-times](https://github.com/ChangkeunJ/visa-times),
-[rent-check](https://github.com/ChangkeunJ/rent-check),
-[rate-ledger](https://github.com/ChangkeunJ/rate-ledger) and
-[april-number](https://github.com/ChangkeunJ/april-number).
+I also track [visa processing times](https://github.com/ChangkeunJ/visa-times), [rents](https://github.com/ChangkeunJ/rent-check), [bank rates](https://github.com/ChangkeunJ/rate-ledger) and [health insurance premiums](https://github.com/ChangkeunJ/april-number).
 
-Upstream, I fixed [Beszel](https://github.com/henrygd/beszel/pull/2333)'s live charts being
-overwritten by a late history response, and a reload bug in its
-[user settings change](https://github.com/henrygd/beszel/pull/1831).
+## Open source contributions
 
-[reiot92@gmail.com](mailto:reiot92@gmail.com)
+In [Wiki.js](https://github.com/requarks/wiki/pull/8159), users could see “5 hours ago” right after signing in. I fixed it by setting PostgreSQL sessions to UTC to match how the app reads timestamps.
+
+I also realigned links and underlines in [PDFKit](https://github.com/foliojs/pdfkit/pull/1830), stopped late responses from overwriting live charts in [Beszel](https://github.com/henrygd/beszel/pull/2333) and fixed form data generation in [Pact's Rust verifier](https://github.com/pact-foundation/pact-reference/pull/592).
+
+---
+
+I took part in Waves 1 and 2 of Gray Swan Arena's IPI Black challenge on indirect prompt injection.
