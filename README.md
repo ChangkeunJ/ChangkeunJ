@@ -25,4 +25,8 @@ I also realigned links and underlines in [PDFKit](https://github.com/foliojs/pdf
 
 ---
 
-I took part in Waves 1 and 2 of Gray Swan Arena's IPI Black challenge on indirect prompt injection.
+<p align="center">
+  <a href="https://www.grayswan.ai/solutions/for-model-builders/arena"><img src="assets/gray-swan.png" alt="Gray Swan Arena" width="48" height="48"></a>
+</p>
+
+<p align="center">I took part in Waves 1 and 2 of Gray&nbsp;Swan&nbsp;Arena's IPI Black challenge on indirect&nbsp;prompt&nbsp;injection.</p>
